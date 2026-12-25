@@ -250,7 +250,7 @@ async function extractFixtureSample(bytes: Uint8Array) {
       );
     }
   } finally {
-    await pdf.destroy();
+    await task.destroy();
   }
 
   return {

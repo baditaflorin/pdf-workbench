@@ -660,6 +660,10 @@ button {
   margin: 8px 0;
 }
 
+.primary-button ~ .primary-button {
+  margin-top: 8px;
+}
+
 .field-heading {
   display: flex;
   gap: 8px;

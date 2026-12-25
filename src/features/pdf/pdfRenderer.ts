@@ -26,7 +26,7 @@ export async function renderPdfPage(
     canvas.height = Math.floor(viewport.height);
     await page.render({ canvas, canvasContext: context, viewport }).promise;
   } finally {
-    await pdf.destroy();
+    await loadingTask.destroy();
   }
 }
 
@@ -84,7 +84,7 @@ export async function extractEmbeddedText(
       }
     }
   } finally {
-    await pdf.destroy();
+    await loadingTask.destroy();
   }
 
   return chunks.join("\n\n");
@@ -116,7 +116,7 @@ export async function extractTextSample(
       }
     }
   } finally {
-    await pdf.destroy();
+    await loadingTask.destroy();
   }
 
   return {

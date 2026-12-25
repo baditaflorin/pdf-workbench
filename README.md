@@ -18,6 +18,7 @@ PDF Workbench is a privacy-first browser PDF toolkit for editing, OCR, forms, co
 
 - Open PDFs locally in the browser; no upload path.
 - Reorder, rotate, delete, and export pages.
+- Merge two or more PDFs into one file, in the order they are picked.
 - Fill detected AcroForm text, checkbox, dropdown, option list, and radio fields.
 - Add text stamps and visible signature appearances.
 - Extract embedded text, OCR rendered pages with Tesseract.js, copy text, and export TXT/Markdown/HTML.
